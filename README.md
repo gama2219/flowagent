@@ -21,6 +21,7 @@ Flow Agent is an AI-powered companion for n8n developers. Allows you to create, 
 ```bash
 git clone https://github.com/gama2219/flowagent.git
 cd flowagent
+uv sync
 ```
 
 ### 2. Configure Environment Variables
