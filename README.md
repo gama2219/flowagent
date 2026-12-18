@@ -4,6 +4,8 @@
 Talk to your n8n workflows.
 
 Flow Agent is an AI-powered companion for n8n developers. Allows you to create, refine, and update workflows simply by chatting.
+<img width="1364" height="600" alt="Screenshot 2026-12-18 at 14-48-52 Agent Chat" src="https://github.com/user-attachments/assets/51335fbb-8e7c-40f0-8513-a3bcfe4c39f4" />
+
 
 ## 📋 Prerequisites
 
@@ -17,7 +19,7 @@ Flow Agent is an AI-powered companion for n8n developers. Allows you to create, 
 ### 1. Clone and enter the project
 
 ```bash
-git clone [https://github.com/gama2219/flowagent.git](https://github.com/gama2219/flowagent.git)
+git clone https://github.com/gama2219/flowagent.git
 cd flowagent
 ```
 
@@ -46,8 +48,3 @@ Opens a Studio Web UI URL where you can chat with the agent.
 uv run langhost serve --reload
 ```
 Serves the agent and provides a chat UI URL. Ensure `REDIS_URI` and `DATABASE_URI` are set in `.env`.
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-```
